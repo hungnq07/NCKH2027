@@ -25,7 +25,7 @@ Robot chó là robot đi bằng bốn chân giống một chú chó. Đề tài 
 | 2 | Trần Đức Nghiêm | 253321480 | Kỹ thuật Robot K66 | _(điền sau)_ |
 | 3 | Đàm Viết Tân | 253311488 | Kỹ thuật Robot K66 | _(điền sau)_ |
 | 4 | Nguyễn Phúc Minh | 253331478 | Kỹ thuật Robot K66 | _(điền sau)_ |
-| 5 | Đào Mạnh Thành | 253331492 | Kỹ thuật Robot K66 | _(điền sau)_ |
+| 5 | Đào Mạnh Thành | 253331492 | Kỹ thuật Robot K66 |STM32F103 (Blue Pill) |
 
 ---
 
@@ -133,7 +133,7 @@ Nhánh `main` được bảo vệ: mọi thay đổi phải qua **Pull Request**
 | `nghiem` | Trần Đức Nghiêm | _(điền sau)_ |
 | `tan` | Đàm Viết Tân | _(điền sau)_ |
 | `minh` | Nguyễn Phúc Minh | _(điền sau)_ |
-| `thanh` | Đào Mạnh Thành | _(điền sau)_ |
+| `thanh` | Đào Mạnh Thành | STM32F103 (Blue Pill) |
 
 Cách đóng góp:
 
